@@ -1,0 +1,28 @@
+# Never bake secrets or local env into the image
+.env
+.env.*
+!.env.example
+
+# Local virtualenv and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Local data (mount as a volume instead of baking into the image)
+data/uploads/*
+data/faiss_index/*
+data/evaluation/*
+!data/uploads/.gitkeep
+!data/faiss_index/.gitkeep
+!data/evaluation/.gitkeep
+
+# VCS / IDE
+.git/
+.github/
+.vscode/
+.idea/
+
+# Docs
+README.md

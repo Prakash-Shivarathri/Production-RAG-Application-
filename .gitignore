@@ -1,0 +1,34 @@
+# Environment
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# uv
+uv.lock.bak
+
+# Data (ingested files and generated indexes should not be versioned)
+data/uploads/*
+!data/uploads/.gitkeep
+data/faiss_index/*
+!data/faiss_index/.gitkeep
+data/evaluation/*
+!data/evaluation/.gitkeep
+
+# Local tool caches
+.deepeval/
+.ruff_cache/
+
+# Evaluation dataset contains personal/company-specific content — keep local only
+Q&A.xlsx
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
